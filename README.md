@@ -1,4 +1,5 @@
-# CS Forensics Toolkit
+# CyberForensic-Toolkit
+Module 1 Assignment
 
 A comprehensive digital forensics dashboard designed to streamline case management, evidence integrity verification, and the execution of industry-standard forensic tools. This toolkit provides a modern web interface (React) powered by a robust Python backend (Flask) to handle evidence processing and tool orchestration.
 
